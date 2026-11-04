@@ -29,7 +29,7 @@
     <td width="52%" valign="top">
       <h3>DataDock</h3>
       <p><strong>CSV analysis and cleanup</strong></p>
-      <p>Check a CSV for missing values and duplicates, then export a cleaned copy. Accounts save reports across devices. Built with a Python API and PostgreSQL.</p>
+      <p>Check a CSV for missing values, duplicates, and inconsistent numbers. Filter rows, compare charts, and export a cleaned copy. The FastAPI backend stores reports in PostgreSQL, checks ownership, and keeps the original upload intact.</p>
       <p><sub>React · TypeScript · FastAPI · pandas · PostgreSQL</sub></p>
       <p><a href="https://datadock-fidel2197.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/DataDock">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/datadock.html">Project details</a></p>
     </td>
@@ -41,14 +41,14 @@
     <td width="50%" valign="top">
       <a href="https://snapchef-nine.vercel.app/"><img src="./assets/project-snapchef.jpg" alt="SnapChef food-photo and recipe workspace" width="100%" /></a>
       <h3>SnapChef</h3>
-      <p>Get recipe ideas from a food photo, adjust preferences, and save recipes to an account. Includes ingredients, substitutions, and estimated nutrition.</p>
+      <p>Get recipe ideas from a food photo, choose servings and preferences, and save recipes to an account. Results include ingredients, substitutions, shopping lists, and nutrition estimates. Supabase handles accounts and saved history; provider errors are shown in the interface.</p>
       <p><sub>Next.js · TypeScript · Supabase · AI APIs</sub></p>
       <p><a href="https://snapchef-nine.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/snapchef">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/snapchef.html">Project details</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://signaldesk-pink-two.vercel.app/"><img src="./assets/project-signaldesk.png" alt="SignalDesk incident response workspace" width="100%" /></a>
       <h3>SignalDesk</h3>
-      <p>Work through simulated incidents and response checklists, with progress saved in the browser. A separate view checks real public service status.</p>
+      <p>Work through simulated incidents, review evidence, and follow response checklists. Status and checklist changes survive a refresh. Separate server routes check public service status and return a rule-based incident review.</p>
       <p><sub>Next.js · React · TypeScript · Public status APIs</sub></p>
       <p><a href="https://signaldesk-pink-two.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/SignalDesk">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/signaldesk.html">Project details</a></p>
     </td>
@@ -57,7 +57,7 @@
 
 ### Team project
 
-<table><tr><td width="48%"><a href="https://cowboy-online-bookstore.vercel.app/"><img src="./assets/project-bookstore.png" alt="Cowboy Bookstore storefront" width="100%" /></a></td><td width="52%" valign="top"><h3>Cowboy Bookstore</h3><p>I contributed the cart, wishlist, checkout interface, and order confirmation. My merged PR includes frontend tests and build checks.</p><p><sub>React · TypeScript · Django REST · PostgreSQL</sub></p><p><a href="https://github.com/CowboysBookstore/bookstore/pull/1">Merged contribution ↗</a> · <a href="https://cowboy-online-bookstore.vercel.app/">Open app ↗</a></p></td></tr></table>
+<table><tr><td width="48%"><a href="https://cowboy-online-bookstore.vercel.app/"><img src="./assets/project-bookstore.png" alt="Cowboy Bookstore storefront" width="100%" /></a></td><td width="52%" valign="top"><h3>Cowboy Bookstore</h3><p>I contributed the cart, wishlist, checkout interface, and order confirmation. The work includes quantity controls, checkout forms, pricing logic, and API-backed product loading. My merged PR includes frontend tests and build checks.</p><p><sub>React · TypeScript · Django REST · PostgreSQL</sub></p><p><a href="https://github.com/CowboysBookstore/bookstore/pull/1">Merged contribution ↗</a> · <a href="https://cowboy-online-bookstore.vercel.app/">Open app ↗</a></p></td></tr></table>
 
 More projects: [Campus Connect](https://github.com/Fidel2197/Campus-Connect) · [Arcane Duel](https://github.com/Fidel2197/Arcane-Duel) · [StudyOps](https://github.com/Fidel2197/StudyOps)
 
@@ -88,11 +88,11 @@ Performance-based certification covering Linux system administration, storage an
   <tr>
     <td width="50%" valign="top">
       <h4>Teaching and technical support</h4>
-      <p>Helped 30+ students in JavaScript and HTML labs. Reviewed 100+ assignments and helped students debug their Tetris projects.</p>
+      <p>Helped 30+ students in JavaScript and HTML labs. Reviewed 100+ assignments and helped students debug their Tetris projects using VS Code, browser tools, and the console. I also kept grade records and gave written and verbal feedback.</p>
     </td>
     <td width="50%" valign="top">
       <h4>Research and community work</h4>
-      <p>Tested robotics prototypes and helped demonstrate them at Engineering Week. As a Resident Assistant, I support 50+ residents and coordinate housing activities.</p>
+      <p>Tested robotics prototypes and helped demonstrate them at Engineering Week. The research work included testing motors and sensors, checking wiring, and recording changes. As a Resident Assistant, I support 50+ residents, organize activities, and document housing concerns.</p>
     </td>
   </tr>
 </table>
