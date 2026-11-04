@@ -4,7 +4,7 @@
 
 <p><strong>Full-Stack Software Developer</strong><br />React · TypeScript · Python / FastAPI · PostgreSQL<br />Computer Science at McNeese State University · Graduating December 2026</p>
 
-<p>I build full-stack applications around everyday workflows: cleaning a messy CSV, planning a meal from a food photo, or working through an incident. I enjoy connecting a clear interface to useful data, and making the failure cases as thoughtful as the happy path.</p>
+<p>I’m a Computer Science student at McNeese. I build web apps with React, Python, and SQL, including DataDock for CSV analysis and SnapChef for recipe ideas from food photos.</p>
 
 <p>
   <a href="https://fidel-portfolio-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_the_work-2563EB?style=for-the-badge" alt="Explore my portfolio" /></a>
@@ -28,8 +28,8 @@
     </td>
     <td width="52%" valign="top">
       <h3>DataDock</h3>
-      <p><strong>From a messy CSV to a useful report.</strong></p>
-      <p>Inspect missing values and duplicates, explore charts, choose cleanup steps, and export a new copy. Accounts keep reports available across devices, with ownership checks and account-isolation tests.</p>
+      <p><strong>CSV analysis and cleanup</strong></p>
+      <p>Upload a CSV, review missing values and duplicates, and export a cleaned copy. Accounts save reports across devices. The API includes ownership checks and account-isolation tests.</p>
       <p><sub>React · TypeScript · FastAPI · pandas · PostgreSQL</sub></p>
       <p><a href="https://datadock-fidel2197.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/DataDock">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/datadock.html">Build notes</a></p>
     </td>
@@ -41,23 +41,23 @@
     <td width="50%" valign="top">
       <a href="https://snapchef-nine.vercel.app/"><img src="./assets/project-snapchef.jpg" alt="SnapChef food-photo and recipe workspace" width="100%" /></a>
       <h3>SnapChef</h3>
-      <p>Start with a food photo and work toward something you can cook: recipe ideas, substitutions, budget and equipment preferences, and saved scans. AI estimates and fixed examples are clearly identified.</p>
+      <p>Get recipe ideas from a food photo, adjust preferences, and save recipes to an account. Includes ingredients, substitutions, and estimated nutrition.</p>
       <p><sub>Next.js · TypeScript · Supabase · AI APIs</sub></p>
       <p><a href="https://snapchef-nine.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/snapchef">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/snapchef.html">Build notes</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://signaldesk-pink-two.vercel.app/"><img src="./assets/project-signaldesk.png" alt="SignalDesk incident response workspace" width="100%" /></a>
       <h3>SignalDesk</h3>
-      <p>Practice incident triage, follow runbooks, and save response progress in your browser. Simulated scenarios are separate from real public status checks. Status changes survive a refresh.</p>
+      <p>Work through simulated incidents and response checklists, with progress saved in the browser. A separate view checks real public service status.</p>
       <p><sub>Next.js · React · TypeScript · Public status APIs</sub></p>
       <p><a href="https://signaldesk-pink-two.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/SignalDesk">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/signaldesk.html">Build notes</a></p>
     </td>
   </tr>
 </table>
 
-### Collaborative development
+### Team project
 
-On **[Cowboy Bookstore](https://github.com/CowboysBookstore/bookstore)**, I contributed the storefront cart, wishlist, checkout/payment interface, and order confirmation flow through a [merged pull request](https://github.com/CowboysBookstore/bookstore/pull/1). The change includes frontend tests, with test, TypeScript, and production-build verification documented in the PR. Checkout currently records pending order requests; payment processing is not connected.
+I contributed the cart, wishlist, checkout interface, and order confirmation for **[Cowboy Bookstore](https://github.com/CowboysBookstore/bookstore)**. My [merged PR](https://github.com/CowboysBookstore/bookstore/pull/1) includes frontend tests and build checks. Checkout records pending order requests.
 
 Also explore **[Campus Connect](https://github.com/Fidel2197/Campus-Connect)** for responsive student networking interfaces, **[Arcane Duel](https://github.com/Fidel2197/Arcane-Duel)** for canvas game logic and gesture recognition, and **[StudyOps](https://github.com/Fidel2197/StudyOps)** for browser-based study planning.
 
@@ -74,7 +74,7 @@ Also explore **[Campus Connect](https://github.com/Fidel2197/Campus-Connect)** f
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=FFFFFF" alt="GitHub Actions" />
 </p>
 
-The project notes connect these tools to specific decisions: React components and state, Python analysis, SQL data models, API boundaries, automated tests, and deployment. [See the skills in context →](https://fidel-portfolio-eta.vercel.app/skills.html)
+[Projects and coursework using these tools →](https://fidel-portfolio-eta.vercel.app/skills.html)
 
 ### Certification
 
@@ -101,8 +101,8 @@ Performance-based certification covering Linux system administration, storage an
 
 ### How I build
 
-I start with the main user flow, then work through the interface, data, and failure cases. I use development tools for implementation, refactoring, and testing, and review the result against the requirements I set. My project pages explain the choices, checks, and lessons behind the finished application. [More about my approach →](https://fidel-portfolio-eta.vercel.app/approach.html)
+I build a working version, test uploads and save flows, then fix what breaks. Recent fixes include DataDock’s sidebar scrolling and SignalDesk’s saved progress. [More about my process →](https://fidel-portfolio-eta.vercel.app/approach.html)
 
 <img src="./assets/color-pulse.svg" alt="" width="100%" />
 
-<p align="center"><strong>Have a role or project in mind?</strong><br /><a href="mailto:fanyanwu@mcneese.edu">Let’s talk</a> · <a href="https://fidel-portfolio-eta.vercel.app/">Explore the portfolio</a></p>
+<p align="center"><strong>Have an idea or a question?</strong><br /><a href="mailto:fanyanwu@mcneese.edu">Let’s talk</a> · <a href="https://fidel-portfolio-eta.vercel.app/">Explore the portfolio</a></p>
