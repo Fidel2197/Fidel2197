@@ -4,7 +4,7 @@
 
 <p><strong>Full-Stack Software Developer</strong><br />React · TypeScript · Python / FastAPI · PostgreSQL<br />Computer Science at McNeese State University · Graduating December 2026</p>
 
-<p>I’m a Computer Science student at McNeese. I build web apps with React, Python, and SQL, including DataDock for CSV analysis and SnapChef for recipe ideas from food photos.</p>
+<p>I’m Fidel, a Computer Science student at McNeese. I build web apps and browser games. My main projects are DataDock, SnapChef, and SignalDesk.</p>
 
 <p>
   <a href="https://fidel-portfolio-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_the_work-2563EB?style=for-the-badge" alt="Explore my portfolio" /></a>
@@ -29,7 +29,7 @@
     <td width="52%" valign="top">
       <h3>DataDock</h3>
       <p><strong>CSV analysis and cleanup</strong></p>
-      <p>Upload a CSV, review missing values and duplicates, and export a cleaned copy. Accounts save reports across devices. The API includes ownership checks and account-isolation tests.</p>
+      <p>Check a CSV for missing values and duplicates, then export a cleaned copy. Accounts save reports across devices. Built with a Python API and PostgreSQL.</p>
       <p><sub>React · TypeScript · FastAPI · pandas · PostgreSQL</sub></p>
       <p><a href="https://datadock-fidel2197.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/DataDock">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/datadock.html">Project details</a></p>
     </td>
@@ -59,7 +59,7 @@
 
 <table><tr><td width="48%"><a href="https://cowboy-online-bookstore.vercel.app/"><img src="./assets/project-bookstore.png" alt="Cowboy Bookstore storefront" width="100%" /></a></td><td width="52%" valign="top"><h3>Cowboy Bookstore</h3><p>I contributed the cart, wishlist, checkout interface, and order confirmation. My merged PR includes frontend tests and build checks.</p><p><sub>React · TypeScript · Django REST · PostgreSQL</sub></p><p><a href="https://github.com/CowboysBookstore/bookstore/pull/1">Merged contribution ↗</a> · <a href="https://cowboy-online-bookstore.vercel.app/">Open app ↗</a></p></td></tr></table>
 
-Also explore **[Campus Connect](https://github.com/Fidel2197/Campus-Connect)** for responsive student networking interfaces, **[Arcane Duel](https://github.com/Fidel2197/Arcane-Duel)** for canvas game logic and gesture recognition, and **[StudyOps](https://github.com/Fidel2197/StudyOps)** for browser-based study planning.
+More projects: [Campus Connect](https://github.com/Fidel2197/Campus-Connect) · [Arcane Duel](https://github.com/Fidel2197/Arcane-Duel) · [StudyOps](https://github.com/Fidel2197/StudyOps)
 
 ### Technologies
 
@@ -88,16 +88,16 @@ Performance-based certification covering Linux system administration, storage an
   <tr>
     <td width="50%" valign="top">
       <h4>Teaching and technical support</h4>
-      <p>Supported 30+ students in JavaScript and HTML labs and tested 100+ assignments. Helped students reproduce bugs, inspect browser errors, and work through Tetris logic without taking over their code.</p>
+      <p>Helped 30+ students in JavaScript and HTML labs. Reviewed 100+ assignments and helped students debug their Tetris projects.</p>
     </td>
     <td width="50%" valign="top">
       <h4>Research and community work</h4>
-      <p>Tested robotic prototypes, isolated sensor and motor issues, and documented iterations. As an RA, I support a community of 50+ students through communication, follow-up, and daily housing operations.</p>
+      <p>Tested robotics prototypes and helped demonstrate them at Engineering Week. As a Resident Assistant, I support 50+ residents and coordinate housing activities.</p>
     </td>
   </tr>
 </table>
 
-[Read the work examples and coursework →](https://fidel-portfolio-eta.vercel.app/experience.html)
+[Experience and education →](https://fidel-portfolio-eta.vercel.app/experience.html)
 
 <img src="./assets/color-pulse.svg" alt="" width="100%" />
 
