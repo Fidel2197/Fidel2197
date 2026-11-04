@@ -31,7 +31,7 @@
       <p><strong>CSV analysis and cleanup</strong></p>
       <p>Upload a CSV, review missing values and duplicates, and export a cleaned copy. Accounts save reports across devices. The API includes ownership checks and account-isolation tests.</p>
       <p><sub>React · TypeScript · FastAPI · pandas · PostgreSQL</sub></p>
-      <p><a href="https://datadock-fidel2197.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/DataDock">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/datadock.html">Build notes</a></p>
+      <p><a href="https://datadock-fidel2197.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/DataDock">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/datadock.html">Project details</a></p>
     </td>
   </tr>
 </table>
@@ -43,21 +43,21 @@
       <h3>SnapChef</h3>
       <p>Get recipe ideas from a food photo, adjust preferences, and save recipes to an account. Includes ingredients, substitutions, and estimated nutrition.</p>
       <p><sub>Next.js · TypeScript · Supabase · AI APIs</sub></p>
-      <p><a href="https://snapchef-nine.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/snapchef">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/snapchef.html">Build notes</a></p>
+      <p><a href="https://snapchef-nine.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/snapchef">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/snapchef.html">Project details</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://signaldesk-pink-two.vercel.app/"><img src="./assets/project-signaldesk.png" alt="SignalDesk incident response workspace" width="100%" /></a>
       <h3>SignalDesk</h3>
       <p>Work through simulated incidents and response checklists, with progress saved in the browser. A separate view checks real public service status.</p>
       <p><sub>Next.js · React · TypeScript · Public status APIs</sub></p>
-      <p><a href="https://signaldesk-pink-two.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/SignalDesk">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/signaldesk.html">Build notes</a></p>
+      <p><a href="https://signaldesk-pink-two.vercel.app/">Open app ↗</a> · <a href="https://github.com/Fidel2197/SignalDesk">Source</a> · <a href="https://fidel-portfolio-eta.vercel.app/signaldesk.html">Project details</a></p>
     </td>
   </tr>
 </table>
 
 ### Team project
 
-I contributed the cart, wishlist, checkout interface, and order confirmation for **[Cowboy Bookstore](https://github.com/CowboysBookstore/bookstore)**. My [merged PR](https://github.com/CowboysBookstore/bookstore/pull/1) includes frontend tests and build checks. Checkout records pending order requests.
+<table><tr><td width="48%"><a href="https://cowboy-online-bookstore.vercel.app/"><img src="./assets/project-bookstore.png" alt="Cowboy Bookstore storefront" width="100%" /></a></td><td width="52%" valign="top"><h3>Cowboy Bookstore</h3><p>I contributed the cart, wishlist, checkout interface, and order confirmation. My merged PR includes frontend tests and build checks.</p><p><sub>React · TypeScript · Django REST · PostgreSQL</sub></p><p><a href="https://github.com/CowboysBookstore/bookstore/pull/1">Merged contribution ↗</a> · <a href="https://cowboy-online-bookstore.vercel.app/">Open app ↗</a></p></td></tr></table>
 
 Also explore **[Campus Connect](https://github.com/Fidel2197/Campus-Connect)** for responsive student networking interfaces, **[Arcane Duel](https://github.com/Fidel2197/Arcane-Duel)** for canvas game logic and gesture recognition, and **[StudyOps](https://github.com/Fidel2197/StudyOps)** for browser-based study planning.
 
@@ -98,10 +98,6 @@ Performance-based certification covering Linux system administration, storage an
 </table>
 
 [Read the work examples and coursework →](https://fidel-portfolio-eta.vercel.app/experience.html)
-
-### How I build
-
-I build a working version, test uploads and save flows, then fix what breaks. Recent fixes include DataDock’s sidebar scrolling and SignalDesk’s saved progress. [More about my process →](https://fidel-portfolio-eta.vercel.app/approach.html)
 
 <img src="./assets/color-pulse.svg" alt="" width="100%" />
 
