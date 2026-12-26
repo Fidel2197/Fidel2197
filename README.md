@@ -2,16 +2,16 @@
 
 <img src="./assets/profile-color-bubbles.svg" alt="Fidel Anyanwu — full-stack developer and TestOut Linux Pro certified" width="100%" />
 
-<p>I’m Fidel, a computer science student at McNeese State University graduating in December 2026. I build web apps with React, TypeScript, Python/FastAPI, and PostgreSQL. I also build browser games.</p>
+<p>I’m Fidel, a full-stack developer based in Lake Charles, Louisiana. I earned my B.S. in Computer Science at McNeese State University in December 2026. I build React and TypeScript interfaces, Python APIs and PostgreSQL databases.</p>
 
 <p>
   <a href="https://fidel-portfolio-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_the_work-2563EB?style=for-the-badge" alt="Explore my portfolio" /></a>
   <a href="https://fidel-portfolio-eta.vercel.app/assets/fidel-anyanwu-resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-0F766E?style=for-the-badge" alt="View my résumé PDF" /></a>
   <a href="https://www.linkedin.com/in/fidel-anyanwu-98a34124b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:fanyanwu@mcneese.edu"><img src="https://img.shields.io/badge/Email-Say_hello-EA580C?style=for-the-badge" alt="Email fanyanwu@mcneese.edu" /></a>
+  <a href="mailto:fanyanwu21@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA580C?style=for-the-badge" alt="Email fanyanwu21@gmail.com" /></a>
 </p>
 
-<p>Seeking internships and entry-level software engineering or full-stack development roles.</p>
+<p>I’m looking for entry-level roles in software engineering, full-stack development or software testing.</p>
 
 </div>
 
@@ -39,7 +39,7 @@
     <td width="50%" valign="top">
       <a href="https://snapchef-nine.vercel.app/"><img src="./assets/project-snapchef.jpg" alt="SnapChef food-photo and recipe workspace" width="100%" /></a>
       <h3>SnapChef</h3>
-      <p>Get recipe ideas from a food photo, choose servings and preferences, and save recipes to an account. Results include ingredients, substitutions, shopping lists, and nutrition estimates. Supabase handles accounts and saved history; provider errors are shown in the interface.</p>
+      <p>Get recipe ideas from a food photo, choose servings and preferences, and save recipes to an account. Results include ingredients, substitutions, shopping lists, and nutrition estimates. Supabase handles accounts and saved history. Provider errors are shown in the interface.</p>
       <p><sub>Next.js · TypeScript · Supabase · AI APIs</sub></p>
       <p><a href="https://snapchef-nine.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Fidel2197/snapchef">Source code</a> · <a href="https://fidel-portfolio-eta.vercel.app/snapchef.html">Project details</a></p>
     </td>
@@ -53,11 +53,20 @@
   </tr>
 </table>
 
+## FaultLab · Senior capstone
+
+I led fault injection and scenario control for a Docker-based test environment. My Python controller validated scenarios, introduced latency, packet loss, disconnects and process failures, and logged each step under a run ID. Our team’s **64 formal fault executions** all met the duration and cleanup requirements.
+
+[Read the FaultLab case study →](https://fidel-portfolio-eta.vercel.app/faultlab.html)
+
 ## Team project
 
 <table><tr><td width="48%"><a href="https://cowboy-online-bookstore.vercel.app/"><img src="./assets/project-bookstore.png" alt="Cowboy Bookstore storefront" width="100%" /></a></td><td width="52%" valign="top"><h3>Cowboy Bookstore</h3><p>I contributed the cart, wishlist, checkout interface, and order confirmation. The work includes quantity controls, checkout forms, pricing logic, and API-backed product loading. My merged PR includes frontend tests and build checks.</p><p><sub>React · TypeScript · Django REST · PostgreSQL</sub></p><p><a href="https://github.com/CowboysBookstore/bookstore/pull/1">Merged contribution ↗</a> · <a href="https://cowboy-online-bookstore.vercel.app/">Open app ↗</a></p></td></tr></table>
 
 **More projects**
+
+- [Fraudulent job posting detection](https://fidel-portfolio-eta.vercel.app/skills.html#machine-learning) — trained PyTorch classifiers on 17,880 postings and achieved 90.75% fraud recall.
+- [TechCore Solutions](https://fidel-portfolio-eta.vercel.app/experience.html#education) — designed a relational database in SQL Server and tested joins and constraints with generated data.
 
 - [Campus Connect](https://github.com/Fidel2197/Campus-Connect) — campus hub for finding tutors, groups, and events.
 - [StudyOps](https://github.com/Fidel2197/StudyOps) — browser-based study planner with flashcards and quizzes.
@@ -95,13 +104,15 @@ Performance-based certification covering Linux system administration, storage an
     </td>
     <td width="50%" valign="top">
       <h4>Research and community work</h4>
-      <p>Tested robotics prototypes and helped demonstrate them at Engineering Week. The research work included testing motors and sensors, checking wiring, and recording changes. As a Resident Assistant, I support 50+ residents, organize activities, and document housing concerns.</p>
+      <p>Tested robotics prototypes and helped demonstrate them at Engineering Week. The research work included testing motors and sensors, checking wiring, and recording changes. As a Resident Assistant, I supported 50+ residents, organized activities and documented housing concerns.</p>
     </td>
   </tr>
 </table>
+
+I also served as NSBE Finance Zone Chair, ACSA Treasurer and Robotics Club Secretary at McNeese. My team won first place in the 2023 Engineering Week VEX Robotics Competition.
 
 [Experience and education →](https://fidel-portfolio-eta.vercel.app/experience.html)
 
 <img src="./assets/color-pulse.svg" alt="" width="100%" />
 
-<p align="center"><strong>Have an idea or a question?</strong><br /><a href="mailto:fanyanwu@mcneese.edu">Let’s talk</a> · <a href="https://fidel-portfolio-eta.vercel.app/">Explore the portfolio</a></p>
+<p align="center"><strong>Have an idea or a question?</strong><br /><a href="mailto:fanyanwu21@gmail.com">fanyanwu21@gmail.com</a> · <a href="https://fidel-portfolio-eta.vercel.app/">Explore the portfolio</a></p>
