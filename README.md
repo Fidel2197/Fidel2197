@@ -57,6 +57,10 @@
 
 I led fault injection and scenario control for a Docker-based test environment. My Python controller validated scenarios, introduced latency, packet loss, disconnects and process failures, and logged each step under a run ID. Our team’s **64 formal fault executions** all met the duration and cleanup requirements.
 
+[![FaultLab process failure demonstration with a timeline of 40 HTTP requests](./assets/faultlab-results.png)](https://fidel-portfolio-eta.vercel.app/faultlab.html#fl-demo)
+
+In this demo, 22 of 40 requests failed when we stopped the server process. The replay recorded 13 failures. Screenshot from Chidera Chuka’s recording of the dashboard I built.
+
 [Read the FaultLab case study →](https://fidel-portfolio-eta.vercel.app/faultlab.html)
 
 ## Team project
