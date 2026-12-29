@@ -1,122 +1,55 @@
-<div align="center">
+<img src="./assets/lake-charles.png" alt="Hey, I’m Fidel. Full-stack developer in Lake Charles, Louisiana." width="100%" />
 
-<img src="./assets/profile-color-bubbles.svg" alt="Fidel Anyanwu — full-stack developer and TestOut Linux Pro certified" width="100%" />
+[**Portfolio**](https://fidel-portfolio-eta.vercel.app/) · [**Résumé**](https://fidel-portfolio-eta.vercel.app/assets/fidel-anyanwu-resume.pdf) · [**LinkedIn**](https://www.linkedin.com/in/fidel-anyanwu-98a34124b/) · [**Email me**](mailto:fanyanwu21@gmail.com)
 
-<p>I’m Fidel, a full-stack developer based in Lake Charles, Louisiana. I earned my B.S. in Computer Science at McNeese State University in December 2026. I build React and TypeScript interfaces, Python APIs and PostgreSQL databases.</p>
+At McNeese, I helped students debug their JavaScript games as a teaching assistant. By senior year, I was writing Python to shut down a server on purpose for our capstone, FaultLab.
 
-<p>
-  <a href="https://fidel-portfolio-eta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore_the_work-2563EB?style=for-the-badge" alt="Explore my portfolio" /></a>
-  <a href="https://fidel-portfolio-eta.vercel.app/assets/fidel-anyanwu-resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-0F766E?style=for-the-badge" alt="View my résumé PDF" /></a>
-  <a href="https://www.linkedin.com/in/fidel-anyanwu-98a34124b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:fanyanwu21@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA580C?style=for-the-badge" alt="Email fanyanwu21@gmail.com" /></a>
-</p>
+I graduated from McNeese State University in December 2026 with a B.S. in Computer Science. I’m looking for an entry-level role in **software engineering or testing**.
 
-<p>I’m looking for entry-level roles in software engineering, full-stack development or software testing.</p>
-
-</div>
-
-<img src="./assets/color-pulse.svg" alt="" width="100%" />
-
-## Featured projects
-
-<table>
-  <tr>
-    <td width="48%" valign="middle">
-      <a href="https://datadock-fidel2197.vercel.app/"><img src="./assets/project-datadock.png" alt="DataDock CSV upload workspace with data-quality guidance" width="100%" /></a>
-    </td>
-    <td width="52%" valign="top">
-      <h3>DataDock</h3>
-      <p><strong>CSV analysis and cleanup</strong></p>
-      <p>Check a CSV for missing values, duplicates, and inconsistent numbers. Filter rows, compare charts, and export a cleaned copy. The FastAPI backend stores reports in PostgreSQL, checks ownership, and keeps the original upload intact.</p>
-      <p><sub>React · TypeScript · FastAPI · pandas · PostgreSQL</sub></p>
-      <p><a href="https://datadock-fidel2197.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Fidel2197/DataDock">Source code</a> · <a href="https://fidel-portfolio-eta.vercel.app/datadock.html">Project details</a></p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://snapchef-nine.vercel.app/"><img src="./assets/project-snapchef.jpg" alt="SnapChef food-photo and recipe workspace" width="100%" /></a>
-      <h3>SnapChef</h3>
-      <p>Get recipe ideas from a food photo, choose servings and preferences, and save recipes to an account. Results include ingredients, substitutions, shopping lists, and nutrition estimates. Supabase handles accounts and saved history. Provider errors are shown in the interface.</p>
-      <p><sub>Next.js · TypeScript · Supabase · AI APIs</sub></p>
-      <p><a href="https://snapchef-nine.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Fidel2197/snapchef">Source code</a> · <a href="https://fidel-portfolio-eta.vercel.app/snapchef.html">Project details</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://signaldesk-pink-two.vercel.app/"><img src="./assets/project-signaldesk.png" alt="SignalDesk incident response workspace" width="100%" /></a>
-      <h3>SignalDesk</h3>
-      <p>Work through simulated incidents, review evidence, and follow response checklists. Status and checklist changes survive a refresh. Separate server routes check public service status and return a rule-based incident review.</p>
-      <p><sub>Next.js · React · TypeScript · Public status APIs</sub></p>
-      <p><a href="https://signaldesk-pink-two.vercel.app/">Live demo ↗</a> · <a href="https://github.com/Fidel2197/SignalDesk">Source code</a> · <a href="https://fidel-portfolio-eta.vercel.app/signaldesk.html">Project details</a></p>
-    </td>
-  </tr>
-</table>
-
-## FaultLab · Senior capstone
-
-I led fault injection and scenario control for a Docker-based test environment. My Python controller validated scenarios, introduced latency, packet loss, disconnects and process failures, and logged each step under a run ID. Our team’s **64 formal fault executions** all met the duration and cleanup requirements.
-
-[![FaultLab process failure demonstration with a timeline of 40 HTTP requests](./assets/faultlab-results.png)](https://fidel-portfolio-eta.vercel.app/faultlab.html#fl-demo)
-
-In this demo, 22 of 40 requests failed when we stopped the server process. The replay recorded 13 failures. Screenshot from Chidera Chuka’s recording of the dashboard I built.
-
-[Read the FaultLab case study →](https://fidel-portfolio-eta.vercel.app/faultlab.html)
-
-## Team project
-
-<table><tr><td width="48%"><a href="https://cowboy-online-bookstore.vercel.app/"><img src="./assets/project-bookstore.png" alt="Cowboy Bookstore storefront" width="100%" /></a></td><td width="52%" valign="top"><h3>Cowboy Bookstore</h3><p>I contributed the cart, wishlist, checkout interface, and order confirmation. The work includes quantity controls, checkout forms, pricing logic, and API-backed product loading. My merged PR includes frontend tests and build checks.</p><p><sub>React · TypeScript · Django REST · PostgreSQL</sub></p><p><a href="https://github.com/CowboysBookstore/bookstore/pull/1">Merged contribution ↗</a> · <a href="https://cowboy-online-bookstore.vercel.app/">Open app ↗</a></p></td></tr></table>
-
-**More projects**
-
-- [Fraudulent job posting detection](https://fidel-portfolio-eta.vercel.app/skills.html#machine-learning) — trained PyTorch classifiers on 17,880 postings and achieved 90.75% fraud recall.
-- [TechCore Solutions](https://fidel-portfolio-eta.vercel.app/experience.html#education) — designed a relational database in SQL Server and tested joins and constraints with generated data.
-
-- [Campus Connect](https://github.com/Fidel2197/Campus-Connect) — campus hub for finding tutors, groups, and events.
-- [StudyOps](https://github.com/Fidel2197/StudyOps) — browser-based study planner with flashcards and quizzes.
-- [Arcane Duel](https://github.com/Fidel2197/Arcane-Duel) — canvas game with gesture-based spell casting.
-- [Tetris](https://fidel-portfolio-eta.vercel.app/tetris.html) — browser game with keyboard and touch controls.
-
-## Technologies
+## Two projects I’d show you first
 
 <p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=111827" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=FFFFFF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&amp;logo=nextdotjs&amp;logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=FFFFFF" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=FFFFFF" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=FFFFFF" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=FFFFFF" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=FFFFFF" alt="GitHub Actions" />
+  <a href="https://datadock-fidel2197.vercel.app/"><img width="48%" src="./assets/project-datadock.png" alt="Try DataDock, my CSV cleanup app" /></a>
+  <a href="https://fidel-portfolio-eta.vercel.app/faultlab.html#fl-demo"><img width="51%" src="./assets/faultlab-results.png" alt="See the FaultLab request timeline from Chidera Chuka’s demo recording" /></a>
 </p>
 
-[Projects and coursework using these tools →](https://fidel-portfolio-eta.vercel.app/skills.html)
+### [DataDock](https://github.com/Fidel2197/DataDock) · CSV cleanup
 
-## Certification
+<sub>React · TypeScript · FastAPI · PostgreSQL</sub>
 
-**TestOut Linux Pro** · Issued November 25, 2024
+I built DataDock to clean up messy CSVs while keeping the original file intact. You can try it without an account using **Open example**.
 
-Performance-based certification covering Linux system administration, storage and file systems, networking, and security/access control. [View certificate (PDF) →](./assets/testout-linux-pro.pdf)
+I replaced a row-by-row loop with pandas operations for finding blanks, extra spaces and duplicates. In a local benchmark on 10,000 rows, those checks went from **284 ms to 25 ms** (median of five runs). Both versions flagged the same issues.
 
-## Experience
+[Try DataDock](https://datadock-fidel2197.vercel.app/) · [See the benchmark](https://github.com/Fidel2197/DataDock/blob/main/docs/performance.md)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Teaching and technical support</h4>
-      <p>Helped 30+ students in JavaScript and HTML labs. Reviewed 100+ assignments and helped students debug their Tetris projects using VS Code, browser tools, and the console. I also kept grade records and gave written and verbal feedback.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Research and community work</h4>
-      <p>Tested robotics prototypes and helped demonstrate them at Engineering Week. The research work included testing motors and sensors, checking wiring, and recording changes. As a Resident Assistant, I supported 50+ residents, organized activities and documented housing concerns.</p>
-    </td>
-  </tr>
-</table>
+### [FaultLab](https://fidel-portfolio-eta.vercel.app/faultlab.html) · Senior capstone
 
-I also served as NSBE Finance Zone Chair, ACSA Treasurer and Robotics Club Secretary at McNeese. My team won first place in the 2023 Engineering Week VEX Robotics Competition.
+<sub>Python · Docker · Linux</sub>
 
-[Experience and education →](https://fidel-portfolio-eta.vercel.app/experience.html)
+We stopped a server for four seconds in one demo. **22 of 40 requests failed** the first time and **13** failed on the replay.
 
-<img src="./assets/color-pulse.svg" alt="" width="100%" />
+I built the dashboard and the Python controller. One thing I learned was to log when Docker actually stopped the service. The scheduled time alone couldn’t tell us which requests were affected.
 
-<p align="center"><strong>Have an idea or a question?</strong><br /><a href="mailto:fanyanwu21@gmail.com">fanyanwu21@gmail.com</a> · <a href="https://fidel-portfolio-eta.vercel.app/">Explore the portfolio</a></p>
+In our formal tests, all 64 fault executions met the duration and cleanup requirements.
+
+[Compare the two runs](https://fidel-portfolio-eta.vercel.app/faultlab.html#fl-demo)
+
+## Inside the code
+
+- **[SnapChef](https://snapchef-nine.vercel.app/)** turns a food photo into recipe ideas. [This test](https://github.com/Fidel2197/snapchef/blob/main/src/components/snapchef/use-account-history.test.tsx) checks what happens if you sign out while your saved recipes are still loading.
+- **[SignalDesk](https://signaldesk-pink-two.vercel.app/)** lets you practice responding to incidents. [These tests](https://github.com/Fidel2197/SignalDesk/blob/main/tests/public-signals.test.ts) check that a status page timing out won’t make a service look healthy.
+- **[Cowboy Bookstore](https://cowboy-online-bookstore.vercel.app/)** was a team project. [My merged pull request](https://github.com/CowboysBookstore/bookstore/pull/1) covers the cart, wishlist, checkout and order confirmation.
+
+<details>
+<summary>More from McNeese</summary>
+
+I tested robotics prototypes in the lab and helped demonstrate them at Engineering Week. My team took first place in the 2023 VEX Robotics Competition. I also supported 50+ residents as an RA and served as Finance Zone Chair for our NSBE chapter, Treasurer for ACSA and Secretary for the Robotics Club.
+
+For a [machine learning project](https://fidel-portfolio-eta.vercel.app/skills.html#machine-learning), I trained a PyTorch model on 17,880 job postings. It caught 90.75% of the fraudulent postings in the evaluation.
+
+[Teaching, research and leadership](https://fidel-portfolio-eta.vercel.app/experience.html) · [TestOut Linux Pro certificate](./assets/testout-linux-pro.pdf)
+
+</details>
+
+I still make games, too. In [Arcane Duel](https://arcane-duel-sable.vercel.app/), you draw spells with your mouse or finger.
